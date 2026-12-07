@@ -27,7 +27,7 @@
     "leaflet": "^1.9.4"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1"
+    "@playwright/test": "^1.65.2"
   },
   "overrides": {
     "devalue": "^5.8.1"
